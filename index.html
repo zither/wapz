@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no">
+<title>文游助手 - WAP文字游戏自动化挂机工具</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{font-size:16px}
+body{
+  font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:linear-gradient(160deg,#101418 0%,#16212b 55%,#0f1b2a 100%);
+  color:#e8edf2;min-height:100vh;
+  display:flex;flex-direction:column;align-items:center;
+  padding:0 20px;
+}
+.wrap{max-width:640px;width:100%;margin:0 auto;flex:1;display:flex;flex-direction:column;justify-content:center}
+
+.logo{display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.logo .badge{
+  width:72px;height:72px;border-radius:20px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#3d8bfd,#5f5ff0);
+  box-shadow:0 12px 32px rgba(61,139,253,.35);
+  font-weight:800;font-size:24px;letter-spacing:1px;color:#fff;
+}
+h1{text-align:center;font-size:28px;font-weight:700;letter-spacing:6px;margin:16px 0 8px}
+.slogan{text-align:center;font-size:15px;color:#8fa3b8;letter-spacing:2px;margin-bottom:6px}
+.en{text-align:center;font-size:13px;color:#5c6f82;letter-spacing:4px;margin-bottom:32px}
+
+.features{
+  display:flex;justify-content:center;gap:20px;flex-wrap:wrap;
+  background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08);
+  border-radius:14px;padding:18px 12px;margin:0 auto 28px;backdrop-filter:blur(6px);
+}
+.features .item{text-align:center}
+.features .ic{width:42px;height:42px;margin:0 auto 8px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+  background:rgba(61,139,253,.16);border:1px solid rgba(61,139,253,.22)}
+.features .t{font-size:12px;color:#9fc4ff;letter-spacing:1px}
+
+.download{display:flex;gap:12px;justify-content:center;margin:0 auto 32px;flex-wrap:wrap}
+.download a{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:12px 28px;border-radius:12px;font-size:15px;font-weight:600;
+  text-decoration:none;letter-spacing:1px;transition:all .2s;
+}
+.download .github{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);color:#e8edf2;
+}
+.download .github:hover{background:rgba(255,255,255,.15)}
+.download .baidu{
+  background:linear-gradient(135deg,#3d8bfd,#2563eb);border:none;color:#fff;
+  box-shadow:0 4px 16px rgba(37,99,235,.3);
+}
+.download .baidu:hover{box-shadow:0 6px 20px rgba(37,99,235,.45)}
+.download .icon{width:20px;height:20px}
+
+.nav{text-align:center;margin-bottom:28px}
+.nav a{
+  display:inline-block;padding:8px 20px;margin:0 6px;border-radius:8px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);
+  color:#8fa3b8;font-size:13px;text-decoration:none;letter-spacing:1px;transition:all .2s;
+}
+.nav a:hover{background:rgba(255,255,255,.12);color:#e8edf2}
+
+.footer{text-align:center;padding:24px 0 28px;color:#7d90a5;font-size:13px;letter-spacing:1px}
+.footer .qq{display:inline-flex;align-items:center;gap:8px;padding:9px 20px;border-radius:999px;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);margin-bottom:14px;color:#e8edf2;
+  font-size:15px;letter-spacing:2px;user-select:all}
+.footer .qq b{color:#7fb2ff;font-weight:700}
+.footer .sub{font-size:11px;color:#5c6f82;letter-spacing:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="logo"><div class="badge">WAP</div></div>
+  <h1>文游助手</h1>
+  <div class="slogan">专为WAP文字游戏而生</div>
+  <div class="en">WAPZ - WAP Text Game Automation Tool</div>
+
+  <div class="features">
+    <div class="item">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="16" rx="2" stroke="#9fc4ff" stroke-width="1.6"/><line x1="3" y1="9" x2="21" y2="9" stroke="#9fc4ff" stroke-width="1.6"/></svg></div>
+      <div class="t">多窗口</div>
+    </div>
+    <div class="item">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 7a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3H9l-4 4v-4a3 3 0 0 1-1-2.2V7z" stroke="#9fc4ff" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+      <div class="t">智能脚本</div>
+    </div>
+    <div class="item">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#9fc4ff" stroke-width="1.6"/><path d="M12 7v5l3.5 2" stroke="#9fc4ff" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+      <div class="t">自动挂机</div>
+    </div>
+    <div class="item">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5z" stroke="#9fc4ff" stroke-width="1.6"/><path d="M2 17l10 5 10-5" stroke="#9fc4ff" stroke-width="1.6"/><path d="M2 12l10 5 10-5" stroke="#9fc4ff" stroke-width="1.6"/></svg></div>
+      <div class="t">脚本导入</div>
+    </div>
+  </div>
+
+  <div class="download">
+    <a class="github" href="https://github.com/zither/wapz/releases" target="_blank">
+      <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+      GitHub 下载
+    </a>
+    <a class="baidu" href="#" target="_blank">
+      <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M11.2 2c-1.3 0-2.4.4-3.2 1.1C7.1 4 6.7 5 6.7 6.3v.4c-.8.4-1.5 1-2 1.8-.5.8-.8 1.7-.8 2.7 0 1.2.4 2.3 1.2 3.2.8.9 1.9 1.4 3.1 1.4h.3c-.2.6-.3 1.2-.3 1.9 0 1.8.8 3.2 2 3.2s2-1.4 2-3.2c0-.7-.1-1.3-.3-1.9h4.6c-.2.6-.3 1.2-.3 1.9 0 1.8.8 3.2 2 3.2s2-1.4 2-3.2c0-.7-.1-1.3-.3-1.9h.3c1.2 0 2.3-.5 3.1-1.4.8-.9 1.2-2 1.2-3.2 0-1-.3-1.9-.8-2.7-.5-.8-1.2-1.4-2-1.8v-.4c0-1.3-.4-2.3-1.3-3.1C14.8 2.4 13.6 2 12.2 2h-1z"/></svg>
+      百度网盘下载
+    </a>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="qq">交流群&nbsp;:&nbsp;<b>39387037</b></div>
+  <div class="sub">WAPZ · 文游助手</div>
+</div>
+</body>
+</html>
